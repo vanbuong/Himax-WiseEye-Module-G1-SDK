@@ -50,6 +50,7 @@ CORE_SETTING = SINGLE_CORE
 APP_TYPE = sample_code_app
 #APP_TYPE = sample_code_prerolling
 #APP_TYPE = sample_code_app_freertos
+#APP_TYPE = mailbox_pingpong   # dual-core mailbox demo, needs CORE_SETTING = DUAL_CORE
 
 ## Variables for FW
 BUILD_TARGETS = big_core_build
